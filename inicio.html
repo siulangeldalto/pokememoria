@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memoria Pokémon</title>
+  <link rel="stylesheet" href="inicio.css" />
+</head>
+<body>
+  <div class="img">
+    <img src="pokemon-logo-pokemon-icon-transparent-free-png.webp" alt="Logo Pokémon">
+  </div>
+
+  <div class="botones">
+    <div class="dificultad">
+      <button class="difficulty-btn" data-level="easy">Fácil</button>
+      <button class="difficulty-btn" data-level="normal">Normal</button>
+      <button class="difficulty-btn" data-level="hard">Difícil</button>
+    </div>
+
+    <div class="pregunta">
+      <button class="circulo">?</button>
+      <button class="circulo">?</button>
+      <button class="circulo" onclick="window.location.href='dificultad.html'">?</button>
+    </div>
+  </div>
+
+   <!-- Carga animada -->
+  <div class="caja hidden" id="loading">
+    <div class="poke">
+      <img src="POKEBOLA.png" alt="">
+    </div>      
+    <h2>Cargando pokemones...</h2>
+  </div>
+  <div id="game-board" class="board"></div>
+
+
+
+
+  <!-- Modal de victoria -->
+  <div id="win-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>¡Felicidades!</h2>
+      <p>¡Has encontrado todos los Pokémon!</p>
+      <button class="eleccion" id="restart-btn">Jugar de nuevo</button>
+    </div>
+  </div>
+
+  <script src="logica.js"></script>
+  <div class="cred">
+    <p>API by: <a href="https://pokeapi.co" target="_blank">PokeAPI</a></p> 
+    <p>Developed by: Daltocorp</p>
+  </div>
+
+  <script src="logica.js"></script>
+</body>
+</html>
